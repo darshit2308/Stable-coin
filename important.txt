@@ -1,0 +1,5 @@
+1) forge install openzeppelin/openzeppelin-contracts  -> Installs openzeppeling library
+2) forge install smartcontractkit/chainlink-brownie-contracts@0.6.1 -> For AggregatorV3Interface
+
+3) Fuzz Tests (Stateless fuzzing): Random data to one function
+4) Invariant Tests (Stateful fuzzing): Random data & randome function calls to many functions.
